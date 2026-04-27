@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "namedInputs": {
+    "default": ["{projectRoot}/src/index.ts"],
+    "sharedGlobals": []
+  },
+  "analytics": false,
+  "useInferencePlugins": false,
+  "useLegacyCache": false
+}

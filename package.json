@@ -1,0 +1,15 @@
+{
+  "name": "nx-glob-outputs-repro",
+  "version": "0.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "bench": "bash bench.sh"
+  },
+  "devDependencies": {
+    "nx": "22.7.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["nx"]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@org/repro",
+  "version": "0.0.0",
+  "private": true,
+  "nx": {
+    "targets": {
+      "prebuild:concrete": {
+        "cache": true,
+        "inputs": ["{projectRoot}/src/index.ts"],
+        "outputs": ["{projectRoot}/src/generated/file.ts"],
+        "executor": "nx:run-commands",
+        "options": {
+          "cwd": "packages/repro",
+          "command": "node -e \"require('fs').writeFileSync('src/generated/file.ts', 'export const x = 1\\n')\""
+        }
+      },
+      "prebuild:glob": {
+        "cache": true,
+        "inputs": ["{projectRoot}/src/index.ts"],
+        "outputs": ["{projectRoot}/src/generated/*"],
+        "executor": "nx:run-commands",
+        "options": {
+          "cwd": "packages/repro",
+          "command": "node -e \"require('fs').writeFileSync('src/generated/file.ts', 'export const x = 1\\n')\""
+        }
+      }
+    }
+  }
+}

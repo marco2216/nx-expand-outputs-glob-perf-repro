@@ -1,0 +1,12 @@
+node_modules
+.nx/cache
+.nx/workspace-data
+.DS_Store
+
+# generated cache target output (re-created on every bench iteration)
+packages/repro/src/generated/
+
+# synthetic seed tree — generated locally by scripts/generate-seed.sh
+# (called automatically from bench.sh on first run). Tweak via SEED_FILES /
+# SEED_FILE_SIZE_KB to amplify the bug.
+seed/
